@@ -1,0 +1,11 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+source=$1
+stage=$2
+
+stage_path() {
+    rsync -aR -- "$source/./$1" "$stage/"
+}
+
+stage_path usr/share/lunarix/ca-certificates.crt
