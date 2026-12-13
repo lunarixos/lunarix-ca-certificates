@@ -1,4 +1,6 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-install -Dm644 "$2" "$1/usr/share/lunarix/ca-certificates.crt"
+install -Dm644 "$2" "$1/etc/ssl/certs/ca-certificates.crt"
+install -d "$1/usr/share/lunarix"
+ln -sfn ../../../etc/ssl/certs/ca-certificates.crt "$1/usr/share/lunarix/ca-certificates.crt"

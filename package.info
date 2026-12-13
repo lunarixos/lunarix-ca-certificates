@@ -1,3 +1,4 @@
 name=lunarix-ca-certificates
 arch=noarch
 essential=yes
+description=System certificate authorities
